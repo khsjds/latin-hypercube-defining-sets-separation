@@ -1,0 +1,80 @@
+{
+  "n": 3,
+  "description": "exhaustive n=3 structure-free baseline, 4 pairs each for x=0 and x=1 (8 total), natural/reverse/best-of-4 (two random orders)",
+  "x0": [
+    {
+      "natural": 4,
+      "reverse": 4,
+      "random": [
+        3,
+        4
+      ],
+      "time_s": 0.020288944244384766
+    },
+    {
+      "natural": 3,
+      "reverse": 3,
+      "random": [
+        3,
+        3
+      ],
+      "time_s": 0.01688218116760254
+    },
+    {
+      "natural": 3,
+      "reverse": 3,
+      "random": [
+        3,
+        3
+      ],
+      "time_s": 0.01552724838256836
+    },
+    {
+      "natural": 3,
+      "reverse": 3,
+      "random": [
+        3,
+        3
+      ],
+      "time_s": 0.016543149948120117
+    }
+  ],
+  "x1": [
+    {
+      "natural": 3,
+      "reverse": 3,
+      "random": [
+        3,
+        3
+      ],
+      "time_s": 0.0167238712310791
+    },
+    {
+      "natural": 3,
+      "reverse": 3,
+      "random": [
+        3,
+        3
+      ],
+      "time_s": 0.015337944030761719
+    },
+    {
+      "natural": 4,
+      "reverse": 4,
+      "random": [
+        3,
+        3
+      ],
+      "time_s": 0.014132976531982422
+    },
+    {
+      "natural": 3,
+      "reverse": 3,
+      "random": [
+        3,
+        3
+      ],
+      "time_s": 0.016190052032470703
+    }
+  ]
+}

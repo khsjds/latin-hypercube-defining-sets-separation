@@ -1,0 +1,237 @@
+"""Verify every reported number in Tables 1, 2, 3 and Section 6.2 directly from data/.
+
+Standard library only; runs in under 2 seconds.
+
+Usage:
+    python3 scripts/verify_tables.py
+"""
+from __future__ import annotations
+
+import json
+import math
+import pathlib
+import statistics
+
+REPO = pathlib.Path(__file__).resolve().parent.parent
+DATA = REPO / "data"
+
+
+def load(rel: str):
+    return json.loads((DATA / rel).read_text())
+
+
+def check_table2_cyclic_attainment() -> None:
+    print("=== Table 2 (Sec. 4.3) and cyclic closure (Sec. 6.2): (4,3), (4,4), (4,5), (6,3) ===")
+    b = load("cyclic_attainment/exp_b_n4k4_cyclic.json")["results"]
+    c = load("cyclic_attainment/exp_c_extend_n4k5.json")["results"]["n4k5"]
+    d = load("cyclic_attainment/exp_d_n6k3.json")
+    oh = load("cyclic_attainment/recheck_onehot.json")
+
+    rows = [
+        ("(4,3)", b["k3"], 4, 8, 28, 2, 4, 8, True),
+        ("(4,4)", b["k4"], 6, 16, 40, 8, 10, 16, True),
+        ("(4,5)", c, 8, 32, 52, 22, 24, 32, True),
+        ("(6,3)", d, 12, 27, 66, 12, 15, 30, False),
+    ]
+    for label, r, seed_sz, mk, f_sz, f_ex, s_ex, alg1_sz, kept in rows:
+        assert r["seed_size"] == seed_sz
+        assert r["face_size"] == f_sz
+        assert r["global_lower_bound"] == mk
+        assert r["face_extra_lower_bound"] == f_ex
+        if "exact_global_min" in r and r["exact_global_min"].get("complete", True):
+            assert r["exact_global_min"]["opt_size"] == mk
+        assert r["exact_face_conditioned"]["extra_beyond_forced"] == f_ex
+        assert r["exact_seed_conditioned"]["extra_beyond_forced"] == s_ex
+        assert r["exact_seed_conditioned"]["opt_size"] == mk
+        assert r["closure_unrestricted"]["size"] == alg1_sz
+        assert r["closure_unrestricted"]["seed_kept"] is kept
+        print(
+            f"  {label}: m^k={mk} (attained), |F|={f_sz} (+{f_ex}), "
+            f"|E*_k|={seed_sz} (+{s_ex}), Alg1={alg1_sz} (seed_kept={kept}) OK"
+        )
+    assert round(c["closure_unrestricted"]["seconds"]) == 1067
+    assert len(oh) == 15
+    assert all(v["onehot_unique"] and v["blocks_met"] == v["blocks_total"] for v in oh.values())
+    print(f"  One-hot independent recheck: {len(oh)}/{len(oh)} witnesses unique & meet all m^k blocks OK")
+
+
+def check_table3a_exact_and_n5_summary() -> None:
+    print("\n=== Table 3(a): Exact (n=3,4) and SMT-assisted (n=5) closure ===")
+    for n, x, expected_n, e_min, e_max, e_mean, a_min, a_max, a_mean, f_min, f_max, f_mean, c_min, c_max in [
+        (3, 0, 4, 2, 2, 2.00, 1, 1, 1.00, 3, 3, 3.00, 1, 3),
+        (3, 1, 4, 2, 2, 2.00, 1, 1, 1.00, 3, 3, 3.00, 1, 3),
+        (4, 0, 576, 4, 6, 4.50, 2, 4, 2.84, 6, 10, 7.34, 7, 391),
+    ]:
+        recs = load(f"exact_closure/n{n}_x{x}_exact_closure.json")
+        assert len(recs) == expected_n
+        assert all(r["level3_ok"] and r["level4_ok"] for r in recs)
+        es = [r["E_star_size"] for r in recs]
+        ad = [r["added_size"] for r in recs]
+        fn = [r["E_aug_size"] for r in recs]
+        cf = [r["n_conflicts"] for r in recs]
+        assert (min(es), max(es), round(statistics.mean(es), 2)) == (e_min, e_max, e_mean)
+        assert (min(ad), max(ad), round(statistics.mean(ad), 2)) == (a_min, a_max, a_mean)
+        assert (min(fn), max(fn), round(statistics.mean(fn), 2)) == (f_min, f_max, f_mean)
+        assert (min(cf), max(cf)) == (c_min, c_max)
+        print(
+            f"  n={n}, x={x} ({expected_n} exact): |E*|={e_min}..{e_max} ({e_mean:.2f}), "
+            f"added={a_min}..{a_max} ({a_mean:.2f}), |E**|={f_min}..{f_max} ({f_mean:.2f}), "
+            f"conflicts={c_min}..{c_max} OK"
+        )
+
+    s5 = load("n5_closure_1000_summary.json")
+    assert s5["sample_size"] == 1000
+    assert (s5["e_star_min"], s5["e_star_max"], round(s5["e_star_mean"], 2)) == (8, 12, 9.88)
+    assert (s5["added_min"], s5["added_max"], round(s5["added_mean"], 2)) == (2, 11, 5.95)
+    assert (s5["unrestricted_min"], s5["unrestricted_max"], round(s5["unrestricted_mean"], 2)) == (11, 17, 13.39)
+    assert (s5["protected_min"], s5["protected_max"], round(s5["protected_mean"], 2)) == (12, 18, 13.98)
+    assert round(s5["unrestricted_sd"], 2) == 0.91
+    assert round(s5["protected_sd"], 2) == 1.00
+    assert round(s5["unrestricted_ci95_halfwidth"], 2) == 0.06
+    assert round(s5["protected_ci95_halfwidth"], 2) == 0.06
+    assert s5["e_star_preserved_unrestricted"] == 317
+    assert s5["diff_final_sets"] == 683
+    assert s5["diff_final_sizes"] == 520
+    assert (s5["u_smaller_than_p"], s5["p_smaller_than_u"]) == (493, 27)
+    print(
+        f"  n=5, x=0 (1000 SMT): |E**_u|={s5['unrestricted_mean']:.2f}+/-{s5['unrestricted_ci95_halfwidth']:.2f} "
+        f"(SD {s5['unrestricted_sd']:.2f}), |E**_p|={s5['protected_mean']:.2f}+/-{s5['protected_ci95_halfwidth']:.2f} "
+        f"(SD {s5['protected_sd']:.2f}), preserved=317/1000, diff_sets=683, diff_sizes=520 OK"
+    )
+
+
+def check_sec62_n4_optimality_gap() -> None:
+    print("\n=== Section 6.2: True global optima for all 576 n=4 targets ===")
+    ga = load("n4_global_min/exp_a_n4k3_global_min.json")["results"]
+    bnb = load("n4_global_min/exp_a_bnb_certify.json")["results"]
+    ex4 = load("exact_closure/n4_x0_exact_closure.json")
+    b4 = load("baselines/n4_baseline_all576.json")["results"]
+
+    assert len(ga) == 576 and len(ex4) == 576 and len(b4) == 576
+    opts = [r["global_min"] for r in ga]
+    assert opts.count(6) == 216
+    assert opts.count(8) == 324
+    assert opts.count(9) == 36
+    assert round(statistics.mean(opts), 2) == 7.31
+
+    packed = sum(1 for r in ga if r["lower_bound_certified"])
+    assert packed == 324
+    assert len(bnb) == 252
+    assert all(r["no_hitting_set_of_size_opt_minus_1"] for r in bnb)
+    assert all(r["witness_completions"] == 1 for r in ga)
+
+    seeded_opt = sum(1 for a, e in zip(ga, ex4) if e["E_aug_size"] == a["global_min"])
+    seeded_plus1 = sum(1 for a, e in zip(ga, ex4) if e["E_aug_size"] == a["global_min"] + 1)
+    assert (seeded_opt, seeded_plus1) == (561, 15)
+
+    nat_opt = sum(1 for a, b in zip(ga, b4) if b["natural"] == a["global_min"])
+    best4_opt = sum(
+        1 for a, b in zip(ga, b4) if min(b["natural"], b["reverse"], *b["random"]) == a["global_min"]
+    )
+    assert (nat_opt, best4_opt) == (47, 402)
+    print(
+        f"  True opt: 6(216), 8(324), 9(36), mean=7.31; certified without Z3 (324 packing + 252 B&B); "
+        f"seeded opt=561/576 (+1 on 15), best4 opt=402/576, nat opt=47/576 OK"
+    )
+
+
+def check_table3b_baselines() -> None:
+    print("\n=== Table 3(b): Matched full-array baselines (n=3,4,5) ===")
+    # n=3
+    b3 = load("baselines/n3_baseline_sample.json")
+    b3_all = b3["x0"] + b3["x1"]
+    s3 = [3] * 8
+    nat3 = [r["natural"] for r in b3_all]
+    rev3 = [r["reverse"] for r in b3_all]
+    best3 = [min(r["natural"], r["reverse"], *r["random"]) for r in b3_all]
+    assert (round(statistics.mean(nat3), 2), round(statistics.mean(rev3), 2), round(statistics.mean(best3), 2)) == (3.25, 3.25, 3.00)
+    wtl3_n = (sum(a < b for a, b in zip(s3, nat3)), sum(a == b for a, b in zip(s3, nat3)), sum(a > b for a, b in zip(s3, nat3)))
+    wtl3_b = (sum(a < b for a, b in zip(s3, best3)), sum(a == b for a, b in zip(s3, best3)), sum(a > b for a, b in zip(s3, best3)))
+    assert (wtl3_n, wtl3_b) == ((2, 6, 0), (0, 8, 0))
+    print(f"  n=3 (8 pairs): seeded=3.00, nat=3.25, rev=3.25, best4=3.00, W/T/L={wtl3_n} / {wtl3_b} OK")
+
+    # n=4 (all 576)
+    ex4 = [r["E_aug_size"] for r in load("exact_closure/n4_x0_exact_closure.json")]
+    b4 = load("baselines/n4_baseline_all576.json")["results"]
+    nat4 = [r["natural"] for r in b4]
+    rev4 = [r["reverse"] for r in b4]
+    best4 = [min(r["natural"], r["reverse"], *r["random"]) for r in b4]
+    assert (round(statistics.mean(ex4), 2), round(statistics.mean(nat4), 2), round(statistics.mean(rev4), 2), round(statistics.mean(best4), 2)) == (7.34, 9.28, 9.28, 7.64)
+    wtl4_n = (sum(a < b for a, b in zip(ex4, nat4)), sum(a == b for a, b in zip(ex4, nat4)), sum(a > b for a, b in zip(ex4, nat4)))
+    wtl4_b = (sum(a < b for a, b in zip(ex4, best4)), sum(a == b for a, b in zip(ex4, best4)), sum(a > b for a, b in zip(ex4, best4)))
+    assert (wtl4_n, wtl4_b) == ((529, 47, 0), (166, 409, 1))
+    print(f"  n=4 (576 pairs): seeded=7.34, nat=9.28, rev=9.28, best4=7.64, W/T/L={wtl4_n} / {wtl4_b} OK")
+
+    # n=5 (100 matched prefix via manifest)
+    m5 = load("baselines/n5_baseline_100_manifest.json")
+    b5 = load("baselines/n5_baseline_sample_100.json")["results"]
+    ents = m5["entries"]
+    assert len(ents) == 100
+    s5 = [e["seeded_unrestricted_size"] for e in ents]
+    nat5 = [e["baseline_natural"] for e in ents]
+    rev5 = [e["baseline_reverse"] for e in ents]
+    best5 = [e["baseline_best_of_4"] for e in ents]
+    q5 = [e["seeded_queries"] for e in ents]
+    assert (round(statistics.mean(s5), 2), round(statistics.mean(nat5), 2), round(statistics.mean(rev5), 2), round(statistics.mean(best5), 2)) == (13.49, 14.84, 14.92, 12.89)
+    assert round(statistics.mean(q5), 2) == 22.65
+    wtl5_n = (sum(a < b for a, b in zip(s5, nat5)), sum(a == b for a, b in zip(s5, nat5)), sum(a > b for a, b in zip(s5, nat5)))
+    wtl5_r = (sum(a < b for a, b in zip(s5, rev5)), sum(a == b for a, b in zip(s5, rev5)), sum(a > b for a, b in zip(s5, rev5)))
+    wtl5_b = (sum(a < b for a, b in zip(s5, best5)), sum(a == b for a, b in zip(s5, best5)), sum(a > b for a, b in zip(s5, best5)))
+    assert (wtl5_n, wtl5_r, wtl5_b) == ((68, 26, 6), (80, 14, 6), (7, 47, 46))
+    diffs = [a - b for a, b in zip(s5, best5)]
+    ci95 = 1.96 * statistics.stdev(diffs) / math.sqrt(len(diffs))
+    assert (round(statistics.mean(diffs), 2), round(ci95, 2)) == (0.60, 0.19)
+    s5_sum = load("n5_closure_1000_summary.json")
+    assert round(s5_sum["mean_time_s_first100"], 2) == 9.66
+    assert round(statistics.mean(r["time_s"] for r in b5), 2) == 43.51
+    print(
+        f"  n=5 (100 pairs): seeded=13.49, nat=14.84, rev=14.92, best4=12.89, "
+        f"W/T/L nat={wtl5_n} rev={wtl5_r} best4={wtl5_b}, diff=0.60+/-0.19, "
+        f"queries=22.65/125, seeded_time=9.66s, base_time=43.51s OK"
+    )
+
+
+def check_conj1_and_proofcheck() -> None:
+    print("\n=== Conjecture 1 (n=4,k=4 & n=5,k=3) and DRAT/LRAT proof-checks ===")
+    c44 = load("conj1/conj1_n4_k4_s13824_seed0.json")
+    assert c44["n"] == 4 and c44["k"] == 4 and c44["exhaustive"] is True
+    assert c44["samples"] == 13824 and c44["sat_checked"] == 13824 and c44["unsat"] == []
+    c53 = load("conj1/conj1_n5_k3_s1000_seed2026.json")
+    assert c53["n"] == 5 and c53["k"] == 3 and c53["samples"] == 1000
+    assert c53["sat_checked"] == 1000 and c53["unsat"] == []
+    print("  Conjecture 1: (4,4) 13824/13824 exhaustive SAT-checked; (5,3) 1000/1000 SAT-checked OK")
+
+    t2 = load("proofcheck/table2_and_controls.json")
+    assert t2["failures"] == []
+    assert len(t2["table2"]) == 17 and all(r["verdict"] == "UNIQUE" for r in t2["table2"])
+    tot_t2_del = sum(r["cells"] for r in t2["deletion_controls"])
+    assert tot_t2_del == 142
+    assert all(r["deletions_with_checked_second_completion"] == r["cells"] for r in t2["deletion_controls"])
+    assert len(t2["contamination"]) == 10 and all(r["pass"] for r in t2["contamination"])
+
+    n5_recs = []
+    for lo, hi in [(0, 250), (250, 500), (500, 750), (750, 1000)]:
+        ch = load(f"proofcheck/n5_proofcheck_{lo}_{hi}.json")
+        assert ch["failures"] == []
+        n5_recs.extend(ch["records"])
+    assert len(n5_recs) == 1000
+    assert all(r["unrestricted"]["verdict"] == "UNIQUE" and r["protected"]["verdict"] == "UNIQUE" for r in n5_recs)
+    tot_n5_del = sum(r["unrestricted_deletions_ok"] for r in n5_recs)
+    assert tot_n5_del == 13391
+    assert all(r["unrestricted_deletions_ok"] == r["unrestricted"]["size"] for r in n5_recs)
+    u_mean = statistics.mean(r["unrestricted"]["size"] for r in n5_recs)
+    p_mean = statistics.mean(r["protected"]["size"] for r in n5_recs)
+    assert (round(u_mean, 3), round(p_mean, 3)) == (13.391, 13.981)
+    print(
+        f"  DRAT+LRAT proof-check: Table 2 17/17 UNIQUE ({tot_t2_del} deletions, 10/10 contamination caught); "
+        f"n=5 2000/2000 UNIQUE ({tot_n5_del} deletions, means {u_mean:.3f}/{p_mean:.3f}) OK"
+    )
+
+
+if __name__ == "__main__":
+    check_table2_cyclic_attainment()
+    check_table3a_exact_and_n5_summary()
+    check_sec62_n4_optimality_gap()
+    check_table3b_baselines()
+    check_conj1_and_proofcheck()
+    print("\nALL STORED DATA AUDITS PASSED.")

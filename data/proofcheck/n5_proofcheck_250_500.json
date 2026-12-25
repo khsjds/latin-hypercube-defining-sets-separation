@@ -1,0 +1,5012 @@
+{
+ "records": [
+  {
+   "idx": 251,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     85486,
+     322638
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     66985,
+     303278
+    ]
+   }
+  },
+  {
+   "idx": 252,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     130501,
+     524225
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     93562,
+     393694
+    ]
+   }
+  },
+  {
+   "idx": 253,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     81775,
+     354130
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     81775,
+     354130
+    ]
+   }
+  },
+  {
+   "idx": 254,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     89465,
+     333680
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     89465,
+     333680
+    ]
+   }
+  },
+  {
+   "idx": 255,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     98296,
+     437846
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     62255,
+     254195
+    ]
+   }
+  },
+  {
+   "idx": 256,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     116898,
+     451214
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     87119,
+     346655
+    ]
+   }
+  },
+  {
+   "idx": 257,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     82992,
+     298824
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     82992,
+     298824
+    ]
+   }
+  },
+  {
+   "idx": 258,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     59043,
+     267566
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     54382,
+     210719
+    ]
+   }
+  },
+  {
+   "idx": 259,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     102590,
+     438952
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     54112,
+     226222
+    ]
+   }
+  },
+  {
+   "idx": 260,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     109806,
+     445379
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     89814,
+     379798
+    ]
+   }
+  },
+  {
+   "idx": 261,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     132278,
+     493100
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     132278,
+     493100
+    ]
+   }
+  },
+  {
+   "idx": 262,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     153102,
+     702956
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     137278,
+     510001
+    ]
+   }
+  },
+  {
+   "idx": 263,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     115747,
+     372244
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     59527,
+     264445
+    ]
+   }
+  },
+  {
+   "idx": 264,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     109535,
+     467594
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     84864,
+     374448
+    ]
+   }
+  },
+  {
+   "idx": 265,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     92505,
+     371453
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     60411,
+     227888
+    ]
+   }
+  },
+  {
+   "idx": 266,
+   "unrestricted": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     96815,
+     338313
+    ]
+   },
+   "unrestricted_deletions_ok": 15,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     88090,
+     372589
+    ]
+   }
+  },
+  {
+   "idx": 267,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     80987,
+     337112
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     110543,
+     396078
+    ]
+   }
+  },
+  {
+   "idx": 268,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     75848,
+     301062
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     75848,
+     301062
+    ]
+   }
+  },
+  {
+   "idx": 269,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     163769,
+     671895
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     81541,
+     369384
+    ]
+   }
+  },
+  {
+   "idx": 270,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     173355,
+     609710
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     90179,
+     364016
+    ]
+   }
+  },
+  {
+   "idx": 271,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     104570,
+     430491
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     168902,
+     597150
+    ]
+   }
+  },
+  {
+   "idx": 272,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     90730,
+     421416
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     136138,
+     483594
+    ]
+   }
+  },
+  {
+   "idx": 273,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     90629,
+     345708
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     90629,
+     345708
+    ]
+   }
+  },
+  {
+   "idx": 274,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     76779,
+     303121
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     70977,
+     293431
+    ]
+   }
+  },
+  {
+   "idx": 275,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     96925,
+     374175
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     99144,
+     378640
+    ]
+   }
+  },
+  {
+   "idx": 276,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     155772,
+     613750
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 16,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     66144,
+     266985
+    ]
+   }
+  },
+  {
+   "idx": 277,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     97489,
+     413901
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     51926,
+     253905
+    ]
+   }
+  },
+  {
+   "idx": 278,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     96984,
+     375113
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     87243,
+     337404
+    ]
+   }
+  },
+  {
+   "idx": 279,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     101870,
+     351982
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     110596,
+     371202
+    ]
+   }
+  },
+  {
+   "idx": 280,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     85487,
+     337829
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     93995,
+     360255
+    ]
+   }
+  },
+  {
+   "idx": 281,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     87809,
+     361040
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     87809,
+     361040
+    ]
+   }
+  },
+  {
+   "idx": 282,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     51072,
+     229630
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     49378,
+     190223
+    ]
+   }
+  },
+  {
+   "idx": 283,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     106043,
+     419942
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     111107,
+     368274
+    ]
+   }
+  },
+  {
+   "idx": 284,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     166803,
+     587835
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     179516,
+     708589
+    ]
+   }
+  },
+  {
+   "idx": 285,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     102763,
+     452911
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     187553,
+     638585
+    ]
+   }
+  },
+  {
+   "idx": 286,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     71849,
+     283916
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     60805,
+     223767
+    ]
+   }
+  },
+  {
+   "idx": 287,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     142193,
+     503595
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     142193,
+     503595
+    ]
+   }
+  },
+  {
+   "idx": 288,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     177828,
+     604834
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     58222,
+     256369
+    ]
+   }
+  },
+  {
+   "idx": 289,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     109191,
+     416262
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     95112,
+     365123
+    ]
+   }
+  },
+  {
+   "idx": 290,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     102619,
+     394393
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     88174,
+     333898
+    ]
+   }
+  },
+  {
+   "idx": 291,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     93054,
+     361433
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     93054,
+     361433
+    ]
+   }
+  },
+  {
+   "idx": 292,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     105253,
+     386694
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     181887,
+     600054
+    ]
+   }
+  },
+  {
+   "idx": 293,
+   "unrestricted": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     53935,
+     201754
+    ]
+   },
+   "unrestricted_deletions_ok": 15,
+   "protected": {
+    "size": 16,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     61141,
+     210311
+    ]
+   }
+  },
+  {
+   "idx": 294,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     98873,
+     408295
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     87320,
+     345487
+    ]
+   }
+  },
+  {
+   "idx": 295,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     76821,
+     318749
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     76821,
+     318749
+    ]
+   }
+  },
+  {
+   "idx": 296,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     142439,
+     517031
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     90197,
+     373806
+    ]
+   }
+  },
+  {
+   "idx": 297,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     200486,
+     673902
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     107273,
+     450601
+    ]
+   }
+  },
+  {
+   "idx": 298,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     99969,
+     406899
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     99969,
+     406899
+    ]
+   }
+  },
+  {
+   "idx": 299,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     81554,
+     302796
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     81554,
+     302796
+    ]
+   }
+  },
+  {
+   "idx": 300,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     86665,
+     358369
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     52028,
+     198251
+    ]
+   }
+  },
+  {
+   "idx": 301,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     185335,
+     666370
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     76145,
+     308143
+    ]
+   }
+  },
+  {
+   "idx": 302,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     91260,
+     377352
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     69245,
+     299337
+    ]
+   }
+  },
+  {
+   "idx": 303,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     107275,
+     431187
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     107792,
+     409822
+    ]
+   }
+  },
+  {
+   "idx": 304,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     106678,
+     366068
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     106678,
+     366068
+    ]
+   }
+  },
+  {
+   "idx": 305,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     81645,
+     307258
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     81645,
+     307258
+    ]
+   }
+  },
+  {
+   "idx": 306,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     102425,
+     388913
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     82333,
+     297818
+    ]
+   }
+  },
+  {
+   "idx": 307,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     103299,
+     428849
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     152346,
+     515195
+    ]
+   }
+  },
+  {
+   "idx": 308,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     49049,
+     212760
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     49049,
+     212760
+    ]
+   }
+  },
+  {
+   "idx": 309,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     88962,
+     378942
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     63586,
+     249010
+    ]
+   }
+  },
+  {
+   "idx": 310,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     168096,
+     609361
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     96625,
+     437384
+    ]
+   }
+  },
+  {
+   "idx": 311,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     109349,
+     378237
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     109349,
+     378237
+    ]
+   }
+  },
+  {
+   "idx": 312,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     175412,
+     573531
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     97807,
+     398051
+    ]
+   }
+  },
+  {
+   "idx": 313,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     99509,
+     380681
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     99509,
+     380681
+    ]
+   }
+  },
+  {
+   "idx": 314,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     154247,
+     566278
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     92745,
+     413887
+    ]
+   }
+  },
+  {
+   "idx": 315,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     170854,
+     641847
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     162882,
+     575494
+    ]
+   }
+  },
+  {
+   "idx": 316,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     160084,
+     542123
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     160084,
+     542123
+    ]
+   }
+  },
+  {
+   "idx": 317,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     79656,
+     312261
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     77232,
+     285925
+    ]
+   }
+  },
+  {
+   "idx": 318,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     89241,
+     339314
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     73094,
+     291963
+    ]
+   }
+  },
+  {
+   "idx": 319,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     90667,
+     360415
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     103447,
+     360714
+    ]
+   }
+  },
+  {
+   "idx": 320,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     72716,
+     260860
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     98916,
+     367999
+    ]
+   }
+  },
+  {
+   "idx": 321,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     105086,
+     424676
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     105086,
+     424676
+    ]
+   }
+  },
+  {
+   "idx": 322,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     107984,
+     415716
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     120733,
+     512685
+    ]
+   }
+  },
+  {
+   "idx": 323,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     79865,
+     412997
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     81431,
+     311295
+    ]
+   }
+  },
+  {
+   "idx": 324,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     99810,
+     402428
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     52039,
+     239487
+    ]
+   }
+  },
+  {
+   "idx": 325,
+   "unrestricted": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     81164,
+     324898
+    ]
+   },
+   "unrestricted_deletions_ok": 15,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     50515,
+     237057
+    ]
+   }
+  },
+  {
+   "idx": 326,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     90588,
+     412674
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     81406,
+     291101
+    ]
+   }
+  },
+  {
+   "idx": 327,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     180730,
+     686770
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     94868,
+     457554
+    ]
+   }
+  },
+  {
+   "idx": 328,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     52585,
+     201038
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     52585,
+     201038
+    ]
+   }
+  },
+  {
+   "idx": 329,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     202725,
+     713473
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     89631,
+     329031
+    ]
+   }
+  },
+  {
+   "idx": 330,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     133056,
+     504726
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     91012,
+     404234
+    ]
+   }
+  },
+  {
+   "idx": 331,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     95779,
+     355970
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     95779,
+     355970
+    ]
+   }
+  },
+  {
+   "idx": 332,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     89647,
+     375553
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     77231,
+     280470
+    ]
+   }
+  },
+  {
+   "idx": 333,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     168404,
+     607451
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     104420,
+     401283
+    ]
+   }
+  },
+  {
+   "idx": 334,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     165780,
+     564531
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     98327,
+     385407
+    ]
+   }
+  },
+  {
+   "idx": 335,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     175825,
+     639380
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     55720,
+     247682
+    ]
+   }
+  },
+  {
+   "idx": 336,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     81191,
+     307239
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     74371,
+     287027
+    ]
+   }
+  },
+  {
+   "idx": 337,
+   "unrestricted": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     54670,
+     242381
+    ]
+   },
+   "unrestricted_deletions_ok": 15,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     54670,
+     242381
+    ]
+   }
+  },
+  {
+   "idx": 338,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     100497,
+     456722
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     91845,
+     392584
+    ]
+   }
+  },
+  {
+   "idx": 339,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     169275,
+     569102
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     50788,
+     210946
+    ]
+   }
+  },
+  {
+   "idx": 340,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     172278,
+     578301
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     172278,
+     578301
+    ]
+   }
+  },
+  {
+   "idx": 341,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     165674,
+     582267
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     110299,
+     455843
+    ]
+   }
+  },
+  {
+   "idx": 342,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     51918,
+     220342
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     81697,
+     364882
+    ]
+   }
+  },
+  {
+   "idx": 343,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     107526,
+     455570
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     79335,
+     298564
+    ]
+   }
+  },
+  {
+   "idx": 344,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     213547,
+     789798
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     213547,
+     789798
+    ]
+   }
+  },
+  {
+   "idx": 345,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     135857,
+     500707
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     135857,
+     500707
+    ]
+   }
+  },
+  {
+   "idx": 346,
+   "unrestricted": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     80266,
+     365197
+    ]
+   },
+   "unrestricted_deletions_ok": 15,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     87694,
+     353250
+    ]
+   }
+  },
+  {
+   "idx": 347,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     89924,
+     339164
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     96323,
+     356364
+    ]
+   }
+  },
+  {
+   "idx": 348,
+   "unrestricted": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     59728,
+     245138
+    ]
+   },
+   "unrestricted_deletions_ok": 15,
+   "protected": {
+    "size": 16,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     66792,
+     250087
+    ]
+   }
+  },
+  {
+   "idx": 349,
+   "unrestricted": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     74062,
+     304346
+    ]
+   },
+   "unrestricted_deletions_ok": 15,
+   "protected": {
+    "size": 16,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     53702,
+     241682
+    ]
+   }
+  },
+  {
+   "idx": 350,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     113993,
+     491466
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     83265,
+     304315
+    ]
+   }
+  },
+  {
+   "idx": 351,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     89700,
+     379949
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     67156,
+     276551
+    ]
+   }
+  },
+  {
+   "idx": 352,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     92844,
+     401360
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     210763,
+     795257
+    ]
+   }
+  },
+  {
+   "idx": 353,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     105573,
+     414686
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 16,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     59214,
+     204363
+    ]
+   }
+  },
+  {
+   "idx": 354,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     82464,
+     297699
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     84947,
+     303755
+    ]
+   }
+  },
+  {
+   "idx": 355,
+   "unrestricted": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     48984,
+     235571
+    ]
+   },
+   "unrestricted_deletions_ok": 15,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     89050,
+     339155
+    ]
+   }
+  },
+  {
+   "idx": 356,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     101359,
+     369815
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     107766,
+     423848
+    ]
+   }
+  },
+  {
+   "idx": 357,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     102004,
+     430307
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     102004,
+     430307
+    ]
+   }
+  },
+  {
+   "idx": 358,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     169990,
+     588133
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     205872,
+     667422
+    ]
+   }
+  },
+  {
+   "idx": 359,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     96001,
+     411347
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     89280,
+     333769
+    ]
+   }
+  },
+  {
+   "idx": 360,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     93345,
+     357438
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     93345,
+     357438
+    ]
+   }
+  },
+  {
+   "idx": 361,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     160832,
+     536452
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     160832,
+     536452
+    ]
+   }
+  },
+  {
+   "idx": 362,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     99795,
+     371304
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     80932,
+     285888
+    ]
+   }
+  },
+  {
+   "idx": 363,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     98456,
+     369885
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     98456,
+     369885
+    ]
+   }
+  },
+  {
+   "idx": 364,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     192080,
+     626177
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     192080,
+     626177
+    ]
+   }
+  },
+  {
+   "idx": 365,
+   "unrestricted": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     84480,
+     319791
+    ]
+   },
+   "unrestricted_deletions_ok": 15,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     84480,
+     319791
+    ]
+   }
+  },
+  {
+   "idx": 366,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     95602,
+     328310
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     95602,
+     328310
+    ]
+   }
+  },
+  {
+   "idx": 367,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     126630,
+     486762
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     84282,
+     330495
+    ]
+   }
+  },
+  {
+   "idx": 368,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     105489,
+     411424
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     168909,
+     550346
+    ]
+   }
+  },
+  {
+   "idx": 369,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     126592,
+     468029
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     151771,
+     523409
+    ]
+   }
+  },
+  {
+   "idx": 370,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     167272,
+     576449
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     167272,
+     576449
+    ]
+   }
+  },
+  {
+   "idx": 371,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     96235,
+     388585
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     175584,
+     661879
+    ]
+   }
+  },
+  {
+   "idx": 372,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     83637,
+     358036
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     83637,
+     358036
+    ]
+   }
+  },
+  {
+   "idx": 373,
+   "unrestricted": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     78259,
+     355877
+    ]
+   },
+   "unrestricted_deletions_ok": 15,
+   "protected": {
+    "size": 16,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     52177,
+     210791
+    ]
+   }
+  },
+  {
+   "idx": 374,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     89628,
+     399623
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     57898,
+     217563
+    ]
+   }
+  },
+  {
+   "idx": 375,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     179073,
+     620594
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     170054,
+     606076
+    ]
+   }
+  },
+  {
+   "idx": 376,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     163166,
+     599392
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     94178,
+     346135
+    ]
+   }
+  },
+  {
+   "idx": 377,
+   "unrestricted": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     89242,
+     364169
+    ]
+   },
+   "unrestricted_deletions_ok": 15,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     89242,
+     364169
+    ]
+   }
+  },
+  {
+   "idx": 378,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     166366,
+     561812
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     156253,
+     594052
+    ]
+   }
+  },
+  {
+   "idx": 379,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     75403,
+     282723
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     83865,
+     321724
+    ]
+   }
+  },
+  {
+   "idx": 380,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     151316,
+     520940
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     56165,
+     256094
+    ]
+   }
+  },
+  {
+   "idx": 381,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     97793,
+     398686
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     97793,
+     398686
+    ]
+   }
+  },
+  {
+   "idx": 382,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     94282,
+     383059
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     65819,
+     276922
+    ]
+   }
+  },
+  {
+   "idx": 383,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     56292,
+     285423
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     163063,
+     595278
+    ]
+   }
+  },
+  {
+   "idx": 384,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     60536,
+     247799
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     60536,
+     247799
+    ]
+   }
+  },
+  {
+   "idx": 385,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     160893,
+     540608
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     160893,
+     540608
+    ]
+   }
+  },
+  {
+   "idx": 386,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     82405,
+     290169
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     82405,
+     290169
+    ]
+   }
+  },
+  {
+   "idx": 387,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     61812,
+     260700
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     64973,
+     231500
+    ]
+   }
+  },
+  {
+   "idx": 388,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     83826,
+     341110
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     83826,
+     341110
+    ]
+   }
+  },
+  {
+   "idx": 389,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     94318,
+     370332
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     94318,
+     370332
+    ]
+   }
+  },
+  {
+   "idx": 390,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     97579,
+     463671
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     87091,
+     342424
+    ]
+   }
+  },
+  {
+   "idx": 391,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     100482,
+     375388
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     106552,
+     364336
+    ]
+   }
+  },
+  {
+   "idx": 392,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     203280,
+     821849
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     51072,
+     270046
+    ]
+   }
+  },
+  {
+   "idx": 393,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     87256,
+     332410
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     57904,
+     274386
+    ]
+   }
+  },
+  {
+   "idx": 394,
+   "unrestricted": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     83908,
+     360709
+    ]
+   },
+   "unrestricted_deletions_ok": 15,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     83908,
+     360709
+    ]
+   }
+  },
+  {
+   "idx": 395,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     96068,
+     370041
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     99988,
+     378506
+    ]
+   }
+  },
+  {
+   "idx": 396,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     93934,
+     328981
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     88621,
+     315759
+    ]
+   }
+  },
+  {
+   "idx": 397,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     97513,
+     362271
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     97513,
+     362271
+    ]
+   }
+  },
+  {
+   "idx": 398,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     102055,
+     425370
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     75408,
+     288631
+    ]
+   }
+  },
+  {
+   "idx": 399,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     178497,
+     581262
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     80876,
+     319530
+    ]
+   }
+  },
+  {
+   "idx": 400,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     192402,
+     670293
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     192402,
+     670293
+    ]
+   }
+  },
+  {
+   "idx": 401,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     110868,
+     452365
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     98047,
+     387014
+    ]
+   }
+  },
+  {
+   "idx": 402,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     159190,
+     570276
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     90437,
+     364126
+    ]
+   }
+  },
+  {
+   "idx": 403,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     53890,
+     215397
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     53890,
+     215397
+    ]
+   }
+  },
+  {
+   "idx": 404,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     103365,
+     391605
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     92011,
+     335815
+    ]
+   }
+  },
+  {
+   "idx": 405,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     212972,
+     815859
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     77390,
+     333586
+    ]
+   }
+  },
+  {
+   "idx": 406,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     175102,
+     610937
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     176667,
+     624145
+    ]
+   }
+  },
+  {
+   "idx": 407,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     96739,
+     434498
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     89579,
+     382962
+    ]
+   }
+  },
+  {
+   "idx": 408,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     113025,
+     438592
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     87968,
+     351901
+    ]
+   }
+  },
+  {
+   "idx": 409,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     83796,
+     343582
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     57042,
+     247867
+    ]
+   }
+  },
+  {
+   "idx": 410,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     97764,
+     406406
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     97764,
+     406406
+    ]
+   }
+  },
+  {
+   "idx": 411,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     137639,
+     488307
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     137639,
+     488307
+    ]
+   }
+  },
+  {
+   "idx": 412,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     192882,
+     644081
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     92690,
+     377142
+    ]
+   }
+  },
+  {
+   "idx": 413,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     73287,
+     279687
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     82054,
+     288467
+    ]
+   }
+  },
+  {
+   "idx": 414,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     183220,
+     675272
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     183220,
+     675272
+    ]
+   }
+  },
+  {
+   "idx": 415,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     87223,
+     365789
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     87223,
+     365789
+    ]
+   }
+  },
+  {
+   "idx": 416,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     86415,
+     348236
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     116667,
+     445380
+    ]
+   }
+  },
+  {
+   "idx": 417,
+   "unrestricted": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     94747,
+     380793
+    ]
+   },
+   "unrestricted_deletions_ok": 15,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     176141,
+     590728
+    ]
+   }
+  },
+  {
+   "idx": 418,
+   "unrestricted": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     54591,
+     236931
+    ]
+   },
+   "unrestricted_deletions_ok": 15,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     49358,
+     197354
+    ]
+   }
+  },
+  {
+   "idx": 419,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     102224,
+     428469
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     144147,
+     509993
+    ]
+   }
+  },
+  {
+   "idx": 420,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     184920,
+     642173
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     183360,
+     594858
+    ]
+   }
+  },
+  {
+   "idx": 421,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     101743,
+     390480
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     101743,
+     390480
+    ]
+   }
+  },
+  {
+   "idx": 422,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     171178,
+     571981
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     150391,
+     523419
+    ]
+   }
+  },
+  {
+   "idx": 423,
+   "unrestricted": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     46319,
+     224326
+    ]
+   },
+   "unrestricted_deletions_ok": 15,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     46319,
+     224326
+    ]
+   }
+  },
+  {
+   "idx": 424,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     93914,
+     398220
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     93914,
+     398220
+    ]
+   }
+  },
+  {
+   "idx": 425,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     86790,
+     375512
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     86790,
+     375512
+    ]
+   }
+  },
+  {
+   "idx": 426,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     241830,
+     889155
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     98824,
+     332326
+    ]
+   }
+  },
+  {
+   "idx": 427,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     97050,
+     366035
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     97050,
+     366035
+    ]
+   }
+  },
+  {
+   "idx": 428,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     88399,
+     313119
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     98801,
+     385707
+    ]
+   }
+  },
+  {
+   "idx": 429,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     147941,
+     490558
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     84081,
+     332872
+    ]
+   }
+  },
+  {
+   "idx": 430,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     141997,
+     507745
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     132942,
+     552874
+    ]
+   }
+  },
+  {
+   "idx": 431,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     147675,
+     506789
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     180628,
+     684705
+    ]
+   }
+  },
+  {
+   "idx": 432,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     183669,
+     764096
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     181070,
+     616182
+    ]
+   }
+  },
+  {
+   "idx": 433,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     183230,
+     642091
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     183230,
+     642091
+    ]
+   }
+  },
+  {
+   "idx": 434,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     101473,
+     370074
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     101473,
+     370074
+    ]
+   }
+  },
+  {
+   "idx": 435,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     171430,
+     554425
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     103814,
+     381737
+    ]
+   }
+  },
+  {
+   "idx": 436,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     101433,
+     425712
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     81983,
+     310788
+    ]
+   }
+  },
+  {
+   "idx": 437,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     163639,
+     552291
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     95853,
+     410841
+    ]
+   }
+  },
+  {
+   "idx": 438,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     102465,
+     415692
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     102465,
+     415692
+    ]
+   }
+  },
+  {
+   "idx": 439,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     78860,
+     328765
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     62196,
+     209852
+    ]
+   }
+  },
+  {
+   "idx": 440,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     119451,
+     520278
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     119451,
+     520278
+    ]
+   }
+  },
+  {
+   "idx": 441,
+   "unrestricted": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     181512,
+     668890
+    ]
+   },
+   "unrestricted_deletions_ok": 15,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     66810,
+     278036
+    ]
+   }
+  },
+  {
+   "idx": 442,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     83837,
+     383116
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     50517,
+     234095
+    ]
+   }
+  },
+  {
+   "idx": 443,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     94045,
+     388317
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     94045,
+     388317
+    ]
+   }
+  },
+  {
+   "idx": 444,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     43898,
+     217258
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 16,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     54353,
+     203905
+    ]
+   }
+  },
+  {
+   "idx": 445,
+   "unrestricted": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     51921,
+     206505
+    ]
+   },
+   "unrestricted_deletions_ok": 15,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     57856,
+     247787
+    ]
+   }
+  },
+  {
+   "idx": 446,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     179562,
+     745705
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     102438,
+     364125
+    ]
+   }
+  },
+  {
+   "idx": 447,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     104730,
+     377225
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     104730,
+     377225
+    ]
+   }
+  },
+  {
+   "idx": 448,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     78442,
+     304187
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     57455,
+     240863
+    ]
+   }
+  },
+  {
+   "idx": 449,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     192775,
+     625596
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     56351,
+     236527
+    ]
+   }
+  },
+  {
+   "idx": 450,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     178330,
+     629448
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     178330,
+     629448
+    ]
+   }
+  },
+  {
+   "idx": 451,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     94620,
+     386110
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     94620,
+     386110
+    ]
+   }
+  },
+  {
+   "idx": 452,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     96348,
+     419648
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     60993,
+     263127
+    ]
+   }
+  },
+  {
+   "idx": 453,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     77195,
+     337175
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     75008,
+     302206
+    ]
+   }
+  },
+  {
+   "idx": 454,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     178680,
+     595858
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     52679,
+     227904
+    ]
+   }
+  },
+  {
+   "idx": 455,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     89733,
+     381373
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     90232,
+     385222
+    ]
+   }
+  },
+  {
+   "idx": 456,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     95201,
+     342600
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     95201,
+     342600
+    ]
+   }
+  },
+  {
+   "idx": 457,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     140426,
+     504697
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     94107,
+     376639
+    ]
+   }
+  },
+  {
+   "idx": 458,
+   "unrestricted": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     110415,
+     385111
+    ]
+   },
+   "unrestricted_deletions_ok": 15,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     110415,
+     385111
+    ]
+   }
+  },
+  {
+   "idx": 459,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     118293,
+     444266
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     105708,
+     371586
+    ]
+   }
+  },
+  {
+   "idx": 460,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     51366,
+     270205
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     51366,
+     270205
+    ]
+   }
+  },
+  {
+   "idx": 461,
+   "unrestricted": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     62829,
+     267727
+    ]
+   },
+   "unrestricted_deletions_ok": 15,
+   "protected": {
+    "size": 17,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     42280,
+     159557
+    ]
+   }
+  },
+  {
+   "idx": 462,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     173901,
+     643262
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     78664,
+     331657
+    ]
+   }
+  },
+  {
+   "idx": 463,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     196798,
+     696528
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     196798,
+     696528
+    ]
+   }
+  },
+  {
+   "idx": 464,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     170380,
+     674036
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     80162,
+     357925
+    ]
+   }
+  },
+  {
+   "idx": 465,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     84429,
+     402880
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 16,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     57663,
+     258109
+    ]
+   }
+  },
+  {
+   "idx": 466,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     93668,
+     353593
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     94181,
+     356225
+    ]
+   }
+  },
+  {
+   "idx": 467,
+   "unrestricted": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     56271,
+     231793
+    ]
+   },
+   "unrestricted_deletions_ok": 15,
+   "protected": {
+    "size": 17,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     41412,
+     159733
+    ]
+   }
+  },
+  {
+   "idx": 468,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     97104,
+     350640
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     89568,
+     339943
+    ]
+   }
+  },
+  {
+   "idx": 469,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     163081,
+     653561
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     81916,
+     320100
+    ]
+   }
+  },
+  {
+   "idx": 470,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     55492,
+     237373
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     47440,
+     210291
+    ]
+   }
+  },
+  {
+   "idx": 471,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     182425,
+     675165
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     91696,
+     384416
+    ]
+   }
+  },
+  {
+   "idx": 472,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     62856,
+     287346
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     55120,
+     234128
+    ]
+   }
+  },
+  {
+   "idx": 473,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     97845,
+     416067
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     102929,
+     461713
+    ]
+   }
+  },
+  {
+   "idx": 474,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     87033,
+     371867
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     87033,
+     371867
+    ]
+   }
+  },
+  {
+   "idx": 475,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     186096,
+     672481
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     58103,
+     246468
+    ]
+   }
+  },
+  {
+   "idx": 476,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     233090,
+     871967
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     96280,
+     381846
+    ]
+   }
+  },
+  {
+   "idx": 477,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     105133,
+     375124
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     177043,
+     707605
+    ]
+   }
+  },
+  {
+   "idx": 478,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     118481,
+     462792
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     148479,
+     519642
+    ]
+   }
+  },
+  {
+   "idx": 479,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     85244,
+     333155
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     99446,
+     358850
+    ]
+   }
+  },
+  {
+   "idx": 480,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     89876,
+     441009
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     89876,
+     441009
+    ]
+   }
+  },
+  {
+   "idx": 481,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     176409,
+     600717
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     79612,
+     319282
+    ]
+   }
+  },
+  {
+   "idx": 482,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     91297,
+     358965
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     104677,
+     420018
+    ]
+   }
+  },
+  {
+   "idx": 483,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     103442,
+     426893
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     165815,
+     607915
+    ]
+   }
+  },
+  {
+   "idx": 484,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     150891,
+     592709
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     150891,
+     592709
+    ]
+   }
+  },
+  {
+   "idx": 485,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     72165,
+     265675
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     72165,
+     265675
+    ]
+   }
+  },
+  {
+   "idx": 486,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     88851,
+     357289
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     85248,
+     317047
+    ]
+   }
+  },
+  {
+   "idx": 487,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     103145,
+     404470
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     79976,
+     334613
+    ]
+   }
+  },
+  {
+   "idx": 488,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     100314,
+     402107
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     100314,
+     402107
+    ]
+   }
+  },
+  {
+   "idx": 489,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     92383,
+     430576
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     92383,
+     430576
+    ]
+   }
+  },
+  {
+   "idx": 490,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     103545,
+     430791
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     87608,
+     359767
+    ]
+   }
+  },
+  {
+   "idx": 491,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     74401,
+     286395
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     55083,
+     250516
+    ]
+   }
+  },
+  {
+   "idx": 492,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     94190,
+     438550
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     98614,
+     411480
+    ]
+   }
+  },
+  {
+   "idx": 493,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     96553,
+     377297
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     78608,
+     276169
+    ]
+   }
+  },
+  {
+   "idx": 494,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     99845,
+     408597
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     48793,
+     228534
+    ]
+   }
+  },
+  {
+   "idx": 495,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     102542,
+     391809
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     90627,
+     389769
+    ]
+   }
+  },
+  {
+   "idx": 496,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     83573,
+     353972
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     48961,
+     237578
+    ]
+   }
+  },
+  {
+   "idx": 497,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     174215,
+     581260
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     174215,
+     581260
+    ]
+   }
+  },
+  {
+   "idx": 498,
+   "unrestricted": {
+    "size": 13,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     83119,
+     306260
+    ]
+   },
+   "unrestricted_deletions_ok": 13,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     87639,
+     312792
+    ]
+   }
+  },
+  {
+   "idx": 499,
+   "unrestricted": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     165256,
+     681511
+    ]
+   },
+   "unrestricted_deletions_ok": 14,
+   "protected": {
+    "size": 15,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     51675,
+     229549
+    ]
+   }
+  },
+  {
+   "idx": 500,
+   "unrestricted": {
+    "size": 12,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     88084,
+     363878
+    ]
+   },
+   "unrestricted_deletions_ok": 12,
+   "protected": {
+    "size": 14,
+    "verdict": "UNIQUE",
+    "proof_bytes": [
+     99710,
+     322005
+    ]
+   }
+  }
+ ],
+ "failures": [],
+ "range": [
+  250,
+  500
+ ],
+ "started": "2026-12-25 13:37:27",
+ "seconds": 228.0,
+ "finished": "2026-12-25 13:41:15"
+}

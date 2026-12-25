@@ -1,0 +1,34 @@
+[
+  {
+    "E_star_size": 2,
+    "n_conflicts": 3,
+    "added_size": 1,
+    "E_aug_size": 3,
+    "level3_ok": true,
+    "level4_ok": true
+  },
+  {
+    "E_star_size": 2,
+    "n_conflicts": 1,
+    "added_size": 1,
+    "E_aug_size": 3,
+    "level3_ok": true,
+    "level4_ok": true
+  },
+  {
+    "E_star_size": 2,
+    "n_conflicts": 1,
+    "added_size": 1,
+    "E_aug_size": 3,
+    "level3_ok": true,
+    "level4_ok": true
+  },
+  {
+    "E_star_size": 2,
+    "n_conflicts": 3,
+    "added_size": 1,
+    "E_aug_size": 3,
+    "level3_ok": true,
+    "level4_ok": true
+  }
+]

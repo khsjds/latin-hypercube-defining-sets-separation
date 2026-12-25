@@ -1,0 +1,910 @@
+{
+  "n": 5,
+  "x": 0,
+  "sample_size": 100,
+  "seed": 7,
+  "n_random_orders": 2,
+  "wall_seconds": 4351.2,
+  "results": [
+    {
+      "natural": 16,
+      "reverse": 13,
+      "random": [
+        14,
+        14
+      ],
+      "time_s": 47.00230002403259
+    },
+    {
+      "natural": 15,
+      "reverse": 14,
+      "random": [
+        13,
+        11
+      ],
+      "time_s": 57.024182081222534
+    },
+    {
+      "natural": 16,
+      "reverse": 17,
+      "random": [
+        13,
+        15
+      ],
+      "time_s": 67.94977688789368
+    },
+    {
+      "natural": 14,
+      "reverse": 13,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 65.20037293434143
+    },
+    {
+      "natural": 15,
+      "reverse": 13,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 55.640904903411865
+    },
+    {
+      "natural": 15,
+      "reverse": 14,
+      "random": [
+        14,
+        13
+      ],
+      "time_s": 58.698604106903076
+    },
+    {
+      "natural": 13,
+      "reverse": 16,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 42.41158390045166
+    },
+    {
+      "natural": 16,
+      "reverse": 16,
+      "random": [
+        14,
+        13
+      ],
+      "time_s": 39.648454904556274
+    },
+    {
+      "natural": 16,
+      "reverse": 15,
+      "random": [
+        12,
+        13
+      ],
+      "time_s": 39.9167320728302
+    },
+    {
+      "natural": 15,
+      "reverse": 14,
+      "random": [
+        14,
+        13
+      ],
+      "time_s": 41.154638051986694
+    },
+    {
+      "natural": 14,
+      "reverse": 14,
+      "random": [
+        14,
+        12
+      ],
+      "time_s": 43.66566586494446
+    },
+    {
+      "natural": 14,
+      "reverse": 17,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 42.52592897415161
+    },
+    {
+      "natural": 16,
+      "reverse": 14,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 62.246330976486206
+    },
+    {
+      "natural": 13,
+      "reverse": 16,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 78.22184014320374
+    },
+    {
+      "natural": 17,
+      "reverse": 18,
+      "random": [
+        13,
+        14
+      ],
+      "time_s": 67.36402797698975
+    },
+    {
+      "natural": 14,
+      "reverse": 15,
+      "random": [
+        13,
+        14
+      ],
+      "time_s": 66.88926601409912
+    },
+    {
+      "natural": 16,
+      "reverse": 16,
+      "random": [
+        13,
+        14
+      ],
+      "time_s": 39.46336483955383
+    },
+    {
+      "natural": 13,
+      "reverse": 14,
+      "random": [
+        14,
+        13
+      ],
+      "time_s": 41.00844693183899
+    },
+    {
+      "natural": 13,
+      "reverse": 16,
+      "random": [
+        13,
+        14
+      ],
+      "time_s": 33.896612882614136
+    },
+    {
+      "natural": 13,
+      "reverse": 15,
+      "random": [
+        12,
+        14
+      ],
+      "time_s": 36.5443959236145
+    },
+    {
+      "natural": 14,
+      "reverse": 16,
+      "random": [
+        14,
+        12
+      ],
+      "time_s": 35.830432176589966
+    },
+    {
+      "natural": 16,
+      "reverse": 12,
+      "random": [
+        14,
+        13
+      ],
+      "time_s": 57.809744119644165
+    },
+    {
+      "natural": 15,
+      "reverse": 16,
+      "random": [
+        13,
+        12
+      ],
+      "time_s": 62.9383978843689
+    },
+    {
+      "natural": 15,
+      "reverse": 16,
+      "random": [
+        14,
+        14
+      ],
+      "time_s": 43.471335887908936
+    },
+    {
+      "natural": 14,
+      "reverse": 16,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 65.35019516944885
+    },
+    {
+      "natural": 15,
+      "reverse": 16,
+      "random": [
+        14,
+        14
+      ],
+      "time_s": 39.33863401412964
+    },
+    {
+      "natural": 15,
+      "reverse": 14,
+      "random": [
+        13,
+        14
+      ],
+      "time_s": 46.92704725265503
+    },
+    {
+      "natural": 14,
+      "reverse": 17,
+      "random": [
+        14,
+        15
+      ],
+      "time_s": 41.47014594078064
+    },
+    {
+      "natural": 15,
+      "reverse": 17,
+      "random": [
+        15,
+        13
+      ],
+      "time_s": 41.93046021461487
+    },
+    {
+      "natural": 15,
+      "reverse": 13,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 49.45790410041809
+    },
+    {
+      "natural": 15,
+      "reverse": 14,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 51.590437173843384
+    },
+    {
+      "natural": 15,
+      "reverse": 15,
+      "random": [
+        13,
+        15
+      ],
+      "time_s": 31.23809504508972
+    },
+    {
+      "natural": 13,
+      "reverse": 15,
+      "random": [
+        12,
+        14
+      ],
+      "time_s": 39.36315393447876
+    },
+    {
+      "natural": 12,
+      "reverse": 15,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 48.943013191223145
+    },
+    {
+      "natural": 17,
+      "reverse": 15,
+      "random": [
+        13,
+        14
+      ],
+      "time_s": 33.14149475097656
+    },
+    {
+      "natural": 16,
+      "reverse": 14,
+      "random": [
+        13,
+        12
+      ],
+      "time_s": 38.60728597640991
+    },
+    {
+      "natural": 14,
+      "reverse": 14,
+      "random": [
+        14,
+        13
+      ],
+      "time_s": 36.5196008682251
+    },
+    {
+      "natural": 16,
+      "reverse": 15,
+      "random": [
+        13,
+        14
+      ],
+      "time_s": 40.80904722213745
+    },
+    {
+      "natural": 17,
+      "reverse": 15,
+      "random": [
+        13,
+        14
+      ],
+      "time_s": 33.795140981674194
+    },
+    {
+      "natural": 14,
+      "reverse": 15,
+      "random": [
+        13,
+        14
+      ],
+      "time_s": 34.00226402282715
+    },
+    {
+      "natural": 16,
+      "reverse": 15,
+      "random": [
+        16,
+        14
+      ],
+      "time_s": 26.215561866760254
+    },
+    {
+      "natural": 13,
+      "reverse": 16,
+      "random": [
+        12,
+        14
+      ],
+      "time_s": 32.5961799621582
+    },
+    {
+      "natural": 15,
+      "reverse": 14,
+      "random": [
+        13,
+        14
+      ],
+      "time_s": 43.70922493934631
+    },
+    {
+      "natural": 16,
+      "reverse": 16,
+      "random": [
+        14,
+        13
+      ],
+      "time_s": 28.549853801727295
+    },
+    {
+      "natural": 14,
+      "reverse": 14,
+      "random": [
+        13,
+        12
+      ],
+      "time_s": 38.60175085067749
+    },
+    {
+      "natural": 13,
+      "reverse": 15,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 40.797956228256226
+    },
+    {
+      "natural": 16,
+      "reverse": 14,
+      "random": [
+        12,
+        14
+      ],
+      "time_s": 37.97438716888428
+    },
+    {
+      "natural": 13,
+      "reverse": 14,
+      "random": [
+        14,
+        13
+      ],
+      "time_s": 34.49497103691101
+    },
+    {
+      "natural": 14,
+      "reverse": 14,
+      "random": [
+        14,
+        14
+      ],
+      "time_s": 37.97191905975342
+    },
+    {
+      "natural": 13,
+      "reverse": 15,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 32.60237407684326
+    },
+    {
+      "natural": 14,
+      "reverse": 14,
+      "random": [
+        13,
+        14
+      ],
+      "time_s": 39.27063202857971
+    },
+    {
+      "natural": 15,
+      "reverse": 16,
+      "random": [
+        13,
+        14
+      ],
+      "time_s": 34.03673601150513
+    },
+    {
+      "natural": 15,
+      "reverse": 16,
+      "random": [
+        14,
+        14
+      ],
+      "time_s": 32.88672709465027
+    },
+    {
+      "natural": 16,
+      "reverse": 18,
+      "random": [
+        12,
+        14
+      ],
+      "time_s": 28.54910182952881
+    },
+    {
+      "natural": 13,
+      "reverse": 16,
+      "random": [
+        14,
+        13
+      ],
+      "time_s": 40.7878041267395
+    },
+    {
+      "natural": 17,
+      "reverse": 14,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 43.13416409492493
+    },
+    {
+      "natural": 13,
+      "reverse": 13,
+      "random": [
+        12,
+        14
+      ],
+      "time_s": 51.71689796447754
+    },
+    {
+      "natural": 16,
+      "reverse": 13,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 39.260047912597656
+    },
+    {
+      "natural": 14,
+      "reverse": 15,
+      "random": [
+        12,
+        13
+      ],
+      "time_s": 38.69816493988037
+    },
+    {
+      "natural": 14,
+      "reverse": 15,
+      "random": [
+        13,
+        12
+      ],
+      "time_s": 38.843058824539185
+    },
+    {
+      "natural": 13,
+      "reverse": 14,
+      "random": [
+        13,
+        14
+      ],
+      "time_s": 39.31951904296875
+    },
+    {
+      "natural": 16,
+      "reverse": 15,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 44.63906002044678
+    },
+    {
+      "natural": 15,
+      "reverse": 14,
+      "random": [
+        13,
+        14
+      ],
+      "time_s": 41.59283518791199
+    },
+    {
+      "natural": 16,
+      "reverse": 14,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 44.28404998779297
+    },
+    {
+      "natural": 15,
+      "reverse": 14,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 48.33807992935181
+    },
+    {
+      "natural": 15,
+      "reverse": 14,
+      "random": [
+        13,
+        14
+      ],
+      "time_s": 42.90294599533081
+    },
+    {
+      "natural": 14,
+      "reverse": 18,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 40.12807488441467
+    },
+    {
+      "natural": 16,
+      "reverse": 17,
+      "random": [
+        15,
+        13
+      ],
+      "time_s": 34.418744802474976
+    },
+    {
+      "natural": 17,
+      "reverse": 15,
+      "random": [
+        14,
+        14
+      ],
+      "time_s": 27.804529905319214
+    },
+    {
+      "natural": 16,
+      "reverse": 13,
+      "random": [
+        14,
+        13
+      ],
+      "time_s": 34.67885184288025
+    },
+    {
+      "natural": 16,
+      "reverse": 14,
+      "random": [
+        14,
+        13
+      ],
+      "time_s": 42.763755798339844
+    },
+    {
+      "natural": 15,
+      "reverse": 16,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 42.388346910476685
+    },
+    {
+      "natural": 13,
+      "reverse": 15,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 47.43778109550476
+    },
+    {
+      "natural": 14,
+      "reverse": 14,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 55.97621726989746
+    },
+    {
+      "natural": 14,
+      "reverse": 15,
+      "random": [
+        12,
+        14
+      ],
+      "time_s": 42.48457217216492
+    },
+    {
+      "natural": 18,
+      "reverse": 15,
+      "random": [
+        13,
+        14
+      ],
+      "time_s": 34.74529695510864
+    },
+    {
+      "natural": 15,
+      "reverse": 15,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 35.150322914123535
+    },
+    {
+      "natural": 13,
+      "reverse": 15,
+      "random": [
+        14,
+        14
+      ],
+      "time_s": 44.45098423957825
+    },
+    {
+      "natural": 13,
+      "reverse": 15,
+      "random": [
+        12,
+        13
+      ],
+      "time_s": 39.6867949962616
+    },
+    {
+      "natural": 15,
+      "reverse": 14,
+      "random": [
+        14,
+        14
+      ],
+      "time_s": 40.9151451587677
+    },
+    {
+      "natural": 15,
+      "reverse": 14,
+      "random": [
+        12,
+        13
+      ],
+      "time_s": 43.223016023635864
+    },
+    {
+      "natural": 13,
+      "reverse": 15,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 51.95546102523804
+    },
+    {
+      "natural": 16,
+      "reverse": 15,
+      "random": [
+        14,
+        14
+      ],
+      "time_s": 45.09370303153992
+    },
+    {
+      "natural": 15,
+      "reverse": 13,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 43.490230083465576
+    },
+    {
+      "natural": 15,
+      "reverse": 13,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 39.80944299697876
+    },
+    {
+      "natural": 19,
+      "reverse": 18,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 26.965489864349365
+    },
+    {
+      "natural": 15,
+      "reverse": 14,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 38.28796315193176
+    },
+    {
+      "natural": 15,
+      "reverse": 15,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 46.86151385307312
+    },
+    {
+      "natural": 16,
+      "reverse": 15,
+      "random": [
+        14,
+        14
+      ],
+      "time_s": 29.098285913467407
+    },
+    {
+      "natural": 16,
+      "reverse": 16,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 50.367249727249146
+    },
+    {
+      "natural": 14,
+      "reverse": 14,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 63.813884973526
+    },
+    {
+      "natural": 15,
+      "reverse": 15,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 40.69611883163452
+    },
+    {
+      "natural": 17,
+      "reverse": 15,
+      "random": [
+        14,
+        13
+      ],
+      "time_s": 45.65928387641907
+    },
+    {
+      "natural": 15,
+      "reverse": 16,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 59.65862989425659
+    },
+    {
+      "natural": 15,
+      "reverse": 17,
+      "random": [
+        14,
+        14
+      ],
+      "time_s": 52.8201048374176
+    },
+    {
+      "natural": 15,
+      "reverse": 15,
+      "random": [
+        13,
+        13
+      ],
+      "time_s": 50.27456188201904
+    },
+    {
+      "natural": 16,
+      "reverse": 15,
+      "random": [
+        14,
+        13
+      ],
+      "time_s": 40.489221811294556
+    },
+    {
+      "natural": 15,
+      "reverse": 14,
+      "random": [
+        12,
+        13
+      ],
+      "time_s": 43.26747703552246
+    },
+    {
+      "natural": 14,
+      "reverse": 16,
+      "random": [
+        13,
+        14
+      ],
+      "time_s": 32.470669984817505
+    },
+    {
+      "natural": 13,
+      "reverse": 14,
+      "random": [
+        14,
+        13
+      ],
+      "time_s": 42.97458600997925
+    }
+  ]
+}

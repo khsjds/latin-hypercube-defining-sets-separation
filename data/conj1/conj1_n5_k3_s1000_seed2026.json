@@ -1,0 +1,15 @@
+{
+ "n": 5,
+ "k": 3,
+ "samples": 1000,
+ "seed": 2026,
+ "class_sizes": [
+  1344,
+  1344
+ ],
+ "sat_checked": 1000,
+ "unsat": [],
+ "cyclic_sampled": 0,
+ "exhaustive": false,
+ "mean_time_s": 0.105
+}

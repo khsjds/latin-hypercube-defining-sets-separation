@@ -1,0 +1,92 @@
+{
+ "exp_b_n4k4_cyclic.json:k3:exact_global_min": {
+  "size": 8,
+  "onehot_unique": true,
+  "blocks_met": 8,
+  "blocks_total": 8
+ },
+ "exp_b_n4k4_cyclic.json:k3:exact_face_conditioned": {
+  "size": 30,
+  "onehot_unique": true,
+  "blocks_met": 8,
+  "blocks_total": 8
+ },
+ "exp_b_n4k4_cyclic.json:k3:exact_seed_conditioned": {
+  "size": 8,
+  "onehot_unique": true,
+  "blocks_met": 8,
+  "blocks_total": 8
+ },
+ "exp_b_n4k4_cyclic.json:k3:closure_unrestricted": {
+  "size": 8,
+  "onehot_unique": true,
+  "blocks_met": 8,
+  "blocks_total": 8
+ },
+ "exp_b_n4k4_cyclic.json:k4:exact_global_min": {
+  "size": 16,
+  "onehot_unique": true,
+  "blocks_met": 16,
+  "blocks_total": 16
+ },
+ "exp_b_n4k4_cyclic.json:k4:exact_face_conditioned": {
+  "size": 48,
+  "onehot_unique": true,
+  "blocks_met": 16,
+  "blocks_total": 16
+ },
+ "exp_b_n4k4_cyclic.json:k4:exact_seed_conditioned": {
+  "size": 16,
+  "onehot_unique": true,
+  "blocks_met": 16,
+  "blocks_total": 16
+ },
+ "exp_b_n4k4_cyclic.json:k4:closure_unrestricted": {
+  "size": 16,
+  "onehot_unique": true,
+  "blocks_met": 16,
+  "blocks_total": 16
+ },
+ "exp_d_n6k3.json:n6k3:exact_face_conditioned": {
+  "size": 78,
+  "onehot_unique": true,
+  "blocks_met": 27,
+  "blocks_total": 27
+ },
+ "exp_d_n6k3.json:n6k3:exact_seed_conditioned": {
+  "size": 27,
+  "onehot_unique": true,
+  "blocks_met": 27,
+  "blocks_total": 27
+ },
+ "exp_d_n6k3.json:n6k3:closure_unrestricted": {
+  "size": 30,
+  "onehot_unique": true,
+  "blocks_met": 27,
+  "blocks_total": 27
+ },
+ "exp_c_extend_n4k5.json:n4k5:exact_global_min": {
+  "size": 32,
+  "onehot_unique": true,
+  "blocks_met": 32,
+  "blocks_total": 32
+ },
+ "exp_c_extend_n4k5.json:n4k5:exact_face_conditioned": {
+  "size": 74,
+  "onehot_unique": true,
+  "blocks_met": 32,
+  "blocks_total": 32
+ },
+ "exp_c_extend_n4k5.json:n4k5:exact_seed_conditioned": {
+  "size": 32,
+  "onehot_unique": true,
+  "blocks_met": 32,
+  "blocks_total": 32
+ },
+ "exp_c_extend_n4k5.json:n4k5:closure_unrestricted": {
+  "size": 32,
+  "onehot_unique": true,
+  "blocks_met": 32,
+  "blocks_total": 32
+ }
+}

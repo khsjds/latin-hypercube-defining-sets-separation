@@ -1,0 +1,354 @@
+{
+ "started": "2026-12-25 13:56:28",
+ "table2": [
+  {
+   "name": "exp_b:k3:closure_unrestricted",
+   "n": 4,
+   "k": 3,
+   "size": 8,
+   "recorded_size": 8,
+   "verdict": "UNIQUE",
+   "seconds": 0.04,
+   "proof_bytes": [
+    1210,
+    9481
+   ],
+   "reason": null
+  },
+  {
+   "name": "exp_b:k3:closure_seed-protected",
+   "n": 4,
+   "k": 3,
+   "size": 8,
+   "recorded_size": 8,
+   "verdict": "UNIQUE",
+   "seconds": 0.03,
+   "proof_bytes": [
+    1210,
+    9481
+   ],
+   "reason": null
+  },
+  {
+   "name": "exp_b:k3:exact_global_min",
+   "n": 4,
+   "k": 3,
+   "size": 8,
+   "recorded_size": 8,
+   "verdict": "UNIQUE",
+   "seconds": 0.04,
+   "proof_bytes": [
+    964,
+    8349
+   ],
+   "reason": null
+  },
+  {
+   "name": "exp_b:k3:exact_face_conditioned",
+   "n": 4,
+   "k": 3,
+   "size": 30,
+   "recorded_size": 30,
+   "verdict": "UNIQUE",
+   "seconds": 0.03,
+   "proof_bytes": [
+    767,
+    5315
+   ],
+   "reason": null
+  },
+  {
+   "name": "exp_b:k3:exact_seed_conditioned",
+   "n": 4,
+   "k": 3,
+   "size": 8,
+   "recorded_size": 8,
+   "verdict": "UNIQUE",
+   "seconds": 0.04,
+   "proof_bytes": [
+    1055,
+    8040
+   ],
+   "reason": null
+  },
+  {
+   "name": "exp_b:k4:closure_unrestricted",
+   "n": 4,
+   "k": 4,
+   "size": 16,
+   "recorded_size": 16,
+   "verdict": "UNIQUE",
+   "seconds": 0.05,
+   "proof_bytes": [
+    18002,
+    101587
+   ],
+   "reason": null
+  },
+  {
+   "name": "exp_b:k4:closure_seed-protected",
+   "n": 4,
+   "k": 4,
+   "size": 16,
+   "recorded_size": 16,
+   "verdict": "UNIQUE",
+   "seconds": 0.05,
+   "proof_bytes": [
+    18002,
+    101587
+   ],
+   "reason": null
+  },
+  {
+   "name": "exp_b:k4:exact_global_min",
+   "n": 4,
+   "k": 4,
+   "size": 16,
+   "recorded_size": 16,
+   "verdict": "UNIQUE",
+   "seconds": 0.05,
+   "proof_bytes": [
+    13211,
+    77868
+   ],
+   "reason": null
+  },
+  {
+   "name": "exp_b:k4:exact_face_conditioned",
+   "n": 4,
+   "k": 4,
+   "size": 48,
+   "recorded_size": 48,
+   "verdict": "UNIQUE",
+   "seconds": 0.05,
+   "proof_bytes": [
+    22441,
+    70865
+   ],
+   "reason": null
+  },
+  {
+   "name": "exp_b:k4:exact_seed_conditioned",
+   "n": 4,
+   "k": 4,
+   "size": 16,
+   "recorded_size": 16,
+   "verdict": "UNIQUE",
+   "seconds": 0.05,
+   "proof_bytes": [
+    38508,
+    121649
+   ],
+   "reason": null
+  },
+  {
+   "name": "exp_c:n4k5:exact_global_min",
+   "n": 4,
+   "k": 5,
+   "size": 32,
+   "recorded_size": 32,
+   "verdict": "UNIQUE",
+   "seconds": 0.14,
+   "proof_bytes": [
+    161945,
+    577209
+   ],
+   "reason": null
+  },
+  {
+   "name": "exp_c:n4k5:exact_face_conditioned",
+   "n": 4,
+   "k": 5,
+   "size": 74,
+   "recorded_size": 74,
+   "verdict": "UNIQUE",
+   "seconds": 0.12,
+   "proof_bytes": [
+    159478,
+    582079
+   ],
+   "reason": null
+  },
+  {
+   "name": "exp_c:n4k5:exact_seed_conditioned",
+   "n": 4,
+   "k": 5,
+   "size": 32,
+   "recorded_size": 32,
+   "verdict": "UNIQUE",
+   "seconds": 0.13,
+   "proof_bytes": [
+    109317,
+    461841
+   ],
+   "reason": null
+  },
+  {
+   "name": "exp_c:n4k5:closure_unrestricted",
+   "n": 4,
+   "k": 5,
+   "size": 32,
+   "recorded_size": 32,
+   "verdict": "UNIQUE",
+   "seconds": 0.13,
+   "proof_bytes": [
+    121253,
+    449034
+   ],
+   "reason": null
+  },
+  {
+   "name": "exp_d:n6k3:exact_face_conditioned",
+   "n": 6,
+   "k": 3,
+   "size": 78,
+   "recorded_size": 78,
+   "verdict": "UNIQUE",
+   "seconds": 0.09,
+   "proof_bytes": [
+    111298,
+    424458
+   ],
+   "reason": null
+  },
+  {
+   "name": "exp_d:n6k3:exact_seed_conditioned",
+   "n": 6,
+   "k": 3,
+   "size": 27,
+   "recorded_size": 27,
+   "verdict": "UNIQUE",
+   "seconds": 0.18,
+   "proof_bytes": [
+    317457,
+    1180726
+   ],
+   "reason": null
+  },
+  {
+   "name": "exp_d:n6k3:closure_unrestricted",
+   "n": 6,
+   "k": 3,
+   "size": 30,
+   "recorded_size": 30,
+   "verdict": "UNIQUE",
+   "seconds": 0.13,
+   "proof_bytes": [
+    210413,
+    790693
+   ],
+   "reason": null
+  }
+ ],
+ "deletion_controls": [
+  {
+   "name": "exp_b:k3:closure_unrestricted",
+   "cells": 8,
+   "deletions_with_checked_second_completion": 8
+  },
+  {
+   "name": "exp_b:k3:exact_global_min",
+   "cells": 8,
+   "deletions_with_checked_second_completion": 8
+  },
+  {
+   "name": "exp_b:k4:closure_unrestricted",
+   "cells": 16,
+   "deletions_with_checked_second_completion": 16
+  },
+  {
+   "name": "exp_b:k4:exact_global_min",
+   "cells": 16,
+   "deletions_with_checked_second_completion": 16
+  },
+  {
+   "name": "exp_c:n4k5:exact_global_min",
+   "cells": 32,
+   "deletions_with_checked_second_completion": 32
+  },
+  {
+   "name": "exp_c:n4k5:closure_unrestricted",
+   "cells": 32,
+   "deletions_with_checked_second_completion": 32
+  },
+  {
+   "name": "exp_d:n6k3:closure_unrestricted",
+   "cells": 30,
+   "deletions_with_checked_second_completion": 30
+  }
+ ],
+ "contamination": [
+  {
+   "test": "one fixed value corrupted (target no longer Latin)",
+   "expected": "REJECTED_INPUT",
+   "got": "REJECTED_INPUT",
+   "reason": "target is not a Latin hypercube",
+   "pass": true
+  },
+  {
+   "test": "non-Latin target (two entries of one line swapped)",
+   "expected": "REJECTED_INPUT",
+   "got": "REJECTED_INPUT",
+   "reason": "target is not a Latin hypercube",
+   "pass": true
+  },
+  {
+   "test": "seed-only set (4 cells, 391 alternatives known)",
+   "expected": "NOT_UNIQUE",
+   "got": "NOT_UNIQUE",
+   "reason": null,
+   "pass": true
+  },
+  {
+   "test": "DRAT proof truncated to half",
+   "expected": "ERROR",
+   "got": "ERROR",
+   "reason": "proof rejected (drat-trim ok=False, lrat-check ok=True)",
+   "pass": true
+  },
+  {
+   "test": "DRAT proof emptied",
+   "expected": "ERROR",
+   "got": "ERROR",
+   "reason": "proof rejected (drat-trim ok=False, lrat-check ok=True)",
+   "pass": true
+  },
+  {
+   "test": "LRAT hint altered in one step",
+   "expected": "ERROR",
+   "got": "ERROR",
+   "reason": "proof rejected (drat-trim ok=True, lrat-check ok=False)",
+   "pass": true
+  },
+  {
+   "test": "LRAT proof truncated to half",
+   "expected": "ERROR",
+   "got": "ERROR",
+   "reason": "proof rejected (drat-trim ok=True, lrat-check ok=False)",
+   "pass": true
+  },
+  {
+   "test": "proof of a different instance substituted",
+   "expected": "ERROR",
+   "got": "ERROR",
+   "reason": "proof rejected (drat-trim ok=False, lrat-check ok=False)",
+   "pass": true
+  },
+  {
+   "test": "bogus over-constraining clause added to a NON-unique set",
+   "expected": "REJECTED",
+   "got": "REJECTED",
+   "reason": "1 clause(s) false on the target (encoder over-constrains)",
+   "pass": true
+  },
+  {
+   "test": "over-constraint consistent with the target (all free cells forced)",
+   "expected": "CAUGHT_BY_DELETION_CONTROL",
+   "got": "CAUGHT_BY_DELETION_CONTROL",
+   "reason": "0/8 deletions still showed a second completion",
+   "pass": true
+  }
+ ],
+ "failures": [],
+ "finished": "2026-12-25 13:56:36"
+}

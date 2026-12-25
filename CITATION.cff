@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the accompanying paper and release."
+title: "Separating Family-Aware and Family-Oblivious Defining Sets in Anchored Latin Hypercubes"
+type: software
+authors:
+  - family-names: Chang
+    given-names: Tao-Hsiang
+    affiliation: "National Chengchi University; Kanazawa University"
+    orcid: "https://orcid.org/0009-0004-0505-1269"
+  - family-names: Hsu
+    given-names: Hao-Yi
+    affiliation: "National Chengchi University"
+  - family-names: Mambo
+    given-names: Masahiro
+    affiliation: "Kanazawa University"
+  - family-names: Tso
+    given-names: Raylin
+    affiliation: "National Chengchi University"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-25"
+repository-code: "https://github.com/khsjds/latin-hypercube-defining-sets-separation"
+keywords:
+  - Latin hypercube
+  - defining set
+  - critical set
+  - Latin bitrade
+  - conflict hypergraph
+  - SAT/SMT solving
