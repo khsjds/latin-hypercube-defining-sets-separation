@@ -417,6 +417,15 @@ def verify_n4_exact_example_and_576() -> None:
     # Explicit 4-cell witness from Example 1
     assert len(completions(Lc, seed | {(0, 0, 0), (0, 1, 0), (1, 0, 1), (1, 1, 1)})) == 1
 
+    # Explicit E* union O^(3) row from Table 1 (8 entries, 6/8 blocks, 6 completions, min extra 2)
+    O3 = {(x, b, 0) for b in range(n)}
+    seed_O3 = seed | O3
+    assert len(seed_O3) == 8
+    assert len({tuple(t % m for t in c) for c in seed_O3}) == 6
+    k_seed_O3, n_other_sO3 = min_extra(Lc, seed_O3)
+    assert n_other_sO3 == 5, f"Expected 5 other completions (6 total) for E* U O^(3), got {n_other_sO3}"
+    assert k_seed_O3 == 2, f"Expected 2 extra cells from E* U O^(3), got {k_seed_O3}"
+
     unique_count = 0
     for C2_i in C2_class:
         for C3_i in C3_class:
@@ -464,10 +473,184 @@ def verify_remark1_seed_blocks() -> None:
     print(f"   n in {{4,6,8,10,12,14}}, k in {{3..7}}, all anchors ({checked} cases): beta(E*_k) == |E*_k| == (k-1)(m^2-m): OK")
 
 
+def verify_proposition2_family_exact() -> None:
+    print("6. Verifying Proposition 2 (GF(2) block-switch family-aware lower bound)...")
+    # Exhaustively verify all 2^4 = 16 switch vectors at (n=4, k=3) across all 4 anchors
+    for x in range(4):
+        n, m, k = 4, 2, 3
+        L_cyc = {a: (sum(a) - x) % n for a in product(range(n), repeat=k)}
+        allowed_c2 = [(r, s) for r in range(m) for s in range(m) if r != x % m]
+        allowed_c3 = [(r, s) for r in range(m) for s in range(m) if s != 0]
+        assert len(allowed_c2) + len(allowed_c3) == (k - 1) * (m * m - m) == 4
+        seen = set()
+        for bits in product((0, 1), repeat=4):
+            z2 = dict(zip(allowed_c2, bits[:2]))
+            z3 = dict(zip(allowed_c3, bits[2:]))
+            C2 = [
+                [(a1 - x + a2 + m * z2.get((a1 % m, a2 % m), 0)) % n for a2 in range(n)]
+                for a1 in range(n)
+            ]
+            C3 = [
+                [(s + a3 + m * z3.get((s % m, a3 % m), 0)) % n for a3 in range(n)]
+                for s in range(n)
+            ]
+            assert C2[x] == list(range(n))
+            assert [C3[s][0] for s in range(n)] == list(range(n))
+            Lz = {
+                (a1, a2, a3): C3[C2[a1][a2]][a3]
+                for a1, a2, a3 in product(range(n), repeat=3)
+            }
+            assert is_latin_hypercube(Lz, n, k)
+            # Check Eq. (gf2-switch) on every cell
+            for a1, a2, a3 in product(range(n), repeat=3):
+                p2 = (a1 - x + a2) % n
+                xor_bit = z2.get((a1 % m, a2 % m), 0) ^ z3.get((p2 % m, a3 % m), 0)
+                assert Lz[(a1, a2, a3)] == (L_cyc[(a1, a2, a3)] + m * xor_bit) % n
+            if any(bits):
+                assert Lz != L_cyc
+            seen.add(tuple(Lz[a] for a in sorted(Lz)))
+        assert len(seen) == 16
+    # Sample verification at (n=4, k=4) (d=6) and (n=6, k=3) (d=12)
+    for n, k in ((4, 4), (6, 3)):
+        m, x = n // 2, 0
+        L_cyc = {a: (sum(a) - x) % n for a in product(range(n), repeat=k)}
+        allowed = [
+            [(r, s) for r in range(m) for s in range(m) if r != x % m]
+        ] + [
+            [(r, s) for r in range(m) for s in range(m) if s != 0]
+            for _ in range(k - 2)
+        ]
+        d = sum(len(al) for al in allowed)
+        assert d == (k - 1) * (m * m - m)
+        # Test each basis vector plus all-ones
+        test_vecs = [[1 if idx == i else 0 for idx in range(d)] for i in range(d)] + [[1] * d]
+        for vec in test_vecs:
+            pos = 0
+            zs = []
+            for al in allowed:
+                zs.append(dict(zip(al, vec[pos : pos + len(al)])))
+                pos += len(al)
+            Cs = []
+            for j in range(k - 1):
+                if j == 0:
+                    Cs.append(
+                        [
+                            [(a1 - x + a2 + m * zs[0].get((a1 % m, a2 % m), 0)) % n for a2 in range(n)]
+                            for a1 in range(n)
+                        ]
+                    )
+                else:
+                    Cs.append(
+                        [
+                            [(s + aj + m * zs[j].get((s % m, aj % m), 0)) % n for aj in range(n)]
+                            for s in range(n)
+                        ]
+                    )
+            Lz = {}
+            for a in product(range(n), repeat=k):
+                val = Cs[0][a[0]][a[1]]
+                for j in range(1, k - 1):
+                    val = Cs[j][val][a[j + 1]]
+                Lz[a] = val
+                # Check GF(2) formula
+                p = (a[0] - x + a[1]) % n
+                xor_bit = zs[0].get((a[0] % m, a[1] % m), 0)
+                for j in range(1, k - 1):
+                    xor_bit ^= zs[j].get((p % m, a[j + 1] % m), 0)
+                    p = (p + a[j + 1]) % n
+                assert val == (L_cyc[a] + m * xor_bit) % n
+            assert Lz != L_cyc
+    print("   (4,3) all 4 anchors x 16 vectors; (4,4) d=6 & (6,3) d=12 basis+all-1s: GF(2) switch exact: OK")
+
+
+def verify_theorem3_constructive_all576() -> None:
+    print("7. Verifying Theorem 3 constructive proof (reassociation / subgroup switch / prime reduced isotope)...")
+    # All 576 members of F_4(0)
+    n, x = 4, 0
+    C2_class = all_ls_with_fixed_row(n, x)
+    C3_class = all_ls_with_fixed_col(n, col=0)
+    F = readout_faces(n, 3, x)
+    case_counts = {"reassoc": 0, "subgroup": 0}
+    for C2 in C2_class:
+        for C3 in C3_class:
+            L = {(a1, a2, a3): C3[C2[a1][a2]][a3] for a1, a2, a3 in product(range(n), repeat=3)}
+            # Step 1: reassociation L'(a1,a2,a3) = C2[a1][C3[a2][a3]]
+            Lp = {(a1, a2, a3): C2[a1][C3[a2][a3]] for a1, a2, a3 in product(range(n), repeat=3)}
+            if Lp != L:
+                assert is_latin_hypercube(Lp, n, 3)
+                assert all(Lp[c] == L[c] for c in F)
+                case_counts["reassoc"] += 1
+                continue
+            # Step 2: extract group G = ([n], .) via phi(a)=C2[a][0], psi(c)=C3[0][c]
+            phi = [C2[a][0] for a in range(n)]
+            psi = [C3[0][c] for c in range(n)]
+            inv_phi = {phi[a]: a for a in range(n)}
+            mul = [[C2[inv_phi[u]][w] for w in range(n)] for u in range(n)]
+            # Verify associativity (group)
+            for u, v, w in product(range(n), repeat=3):
+                assert mul[mul[u][v]][w] == mul[u][mul[v][w]]
+            # Step 3: find a proper nontrivial subgroup H of order 2
+            H = None
+            for h in range(1, n):
+                if mul[h][h] == 0:
+                    H = {0, h}
+                    break
+            assert H is not None
+            g = next(e for e in range(n) if e not in H)
+            s = g
+            gH = {mul[g][h] for h in H}
+            Hs = {mul[h][s] for h in H}
+            gHs = sorted({mul[mul[g][h]][s] for h in H})
+            swap = {gHs[0]: gHs[1], gHs[1]: gHs[0]}
+            Lp2 = dict(L)
+            for a1, a2, a3 in product(range(n), repeat=3):
+                if phi[a1] in gH and a2 in H and psi[a3] in Hs:
+                    Lp2[(a1, a2, a3)] = swap[L[(a1, a2, a3)]]
+            assert Lp2 != L
+            assert is_latin_hypercube(Lp2, n, 3)
+            assert all(Lp2[c] == L[c] for c in F)
+            case_counts["subgroup"] += 1
+    assert sum(case_counts.values()) == 576
+    print(f"   F_4(0) all 576 targets: {case_counts['reassoc']} via reassociation, {case_counts['subgroup']} via subgroup switch: OK")
+
+    # Prime order n=5: cyclic cube (group Z_5, no proper subgroup -> reduced Latin square isotope)
+    n = 5
+    non_cyclic = [
+        R for R in reduced_squares(n, limit=4)
+        if any(R[p][q] != (p + q) % n for p in range(n) for q in range(n))
+    ]
+    R = non_cyclic[0]
+    F5 = readout_faces(n, 3, 0)
+    L5 = {(a1, a2, a3): (a1 + a2 + a3) % n for a1, a2, a3 in product(range(n), repeat=3)}
+    L5p = {(a1, a2, a3): (a2 + R[a1][a3]) % n for a1, a2, a3 in product(range(n), repeat=3)}
+    assert L5p != L5 and is_latin_hypercube(L5p, n, 3) and all(L5p[c] == L5[c] for c in F5)
+    print("   Prime order n=5 cyclic cube: reduced-square isotope witness verified: OK")
+
+
+def verify_remark2_composite() -> None:
+    print("8. Verifying Remark 2 (composite-order block switch at n=9, k=3 -> 3^3=27 blocks)...")
+    n, k, r, s = 9, 3, 3, 3
+    L = {a: sum(a) % n for a in product(range(n), repeat=k)}
+    blocks: dict[tuple[int, ...], list[tuple[int, ...]]] = {}
+    for a in L:
+        blocks.setdefault(tuple(t % s for t in a), []).append(a)
+    assert len(blocks) == s**k == 27
+    assert all(len(b) == r**k == 27 for b in blocks.values())
+    for base in list(blocks)[:5]:
+        Lp = dict(L)
+        for c in blocks[base]:
+            Lp[c] = (L[c] + s) % n
+        assert Lp != L and is_latin_hypercube(Lp, n, k)
+    print("   n=9 (r=3, s=3), k=3: 27 disjoint 27-cell blocks, cyclic shift +3 mod 9 preserves Latinness: OK")
+
+
 if __name__ == "__main__":
     verify_family_aware_upper_bound()
     verify_theorem_a_and_n3_sharpness()
     verify_theorem_b()
     verify_n4_exact_example_and_576()
     verify_remark1_seed_blocks()
+    verify_proposition2_family_exact()
+    verify_theorem3_constructive_all576()
+    verify_remark2_composite()
     print("\nALL SEPARATION CHECKS PASSED.")

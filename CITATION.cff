@@ -17,7 +17,7 @@ authors:
     given-names: Raylin
     affiliation: "National Chengchi University"
 license: MIT
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-25"
 repository-code: "https://github.com/khsjds/latin-hypercube-defining-sets-separation"
 keywords:
